@@ -1,4 +1,6 @@
 - [ ] 리플렉션 제거하기 (= TimePicker 상속받지 말고 직접 만들기)
 - [ ] BottomSheetDialog도 추가하기
 - [ ] min sdk level 23 → 19로 낮추기
+    - 현재 21까지는 진행
 - [ ] (가능하면) 디자인 더 예쁘게 바꾸기
+- [ ] viewbinding 제거하기
